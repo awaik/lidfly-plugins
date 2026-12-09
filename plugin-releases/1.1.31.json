@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "channel": "stable",
+  "status": "draft",
+  "min_installer_version": "1.2.0",
+  "plugin": {
+    "name": "lidfly",
+    "version": "1.1.31"
+  },
+  "source": {
+    "repository": "https://github.com/awaik/direct-mcp-ai-project",
+    "commit": "85db2aadcf3bd424d00e6e9bc9af43a1d4608cea",
+    "skills_tree_sha256": "8798507230df5de7791c89617722c9aa8e046931a40b26afcd5f456566d46ef5"
+  }
+}
