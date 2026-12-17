@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": {
     "repository": "https://github.com/awaik/direct-mcp-ai-project",
-    "commit": "76a714add48e0bc644ab5bb31ca0a3f6662b45df"
+    "commit": "fda34f29963a53ea064088d099a04becd6cd6737"
   },
-  "skills_tree_sha256": "21bb072ac235c4776f582edfab15a96a183fb9412432ad6731f3adf426bf4f73",
+  "skills_tree_sha256": "38420750820a29a8b6ad4c19754379bb74fb3d8223a5cad82058d46d58d8a1ab",
   "skill_count": 32,
   "file_count": 106
 }
