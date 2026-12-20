@@ -222,7 +222,13 @@ describe("plugin bundle contract", () => {
       isIncludedClaudeProjectSourcePath(".openclaw/skills/demo/SKILL.md"),
     ).toBe(false);
     expect(
+      isIncludedClaudeProjectSourcePath("skills-source/demo/SKILL.md"),
+    ).toBe(false);
+    expect(
       isIncludedClaudeProjectSourcePath(".claude/skills/demo/SKILL.md"),
+    ).toBe(true);
+    expect(
+      isIncludedClaudeProjectSourcePath(".agents/skills/demo/SKILL.md"),
     ).toBe(true);
   });
 

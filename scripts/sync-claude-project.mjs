@@ -41,12 +41,15 @@ const excludedSourcePaths = new Set([
   ".codex/notify_project.py",
   ".mcp.json",
 ]);
-// Legacy Codex and OpenClaw skill copies are not used by Claude Desktop and
-// would push the content archive past the installer entry limit.
+// Legacy Codex and OpenClaw skill copies are not used by Claude Desktop, and
+// skills-source only feeds the repository maintenance scripts. Clients read
+// .claude/skills and .agents/skills. The extra copies would push the content
+// archive past the installer entry limit.
 const excludedSourcePrefixes = [
   ".github/",
   ".codex/skills/",
   ".openclaw/skills/",
+  "skills-source/",
 ];
 
 export function isIncludedClaudeProjectSourcePath(relativePath) {
