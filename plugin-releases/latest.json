@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "published_at": "2026-12-21T07:31:48.000Z",
+  "published_at": "2026-12-21T10:16:03.000Z",
   "min_installer_version": "1.3.0",
   "plugin": {
     "name": "lidfly",
-    "version": "1.1.41"
+    "version": "1.1.42"
   },
   "source": {
     "repository": "https://github.com/awaik/direct-mcp-ai-project",
-    "commit": "1bcf7be1cd1efe1f01a72d9a85fcd521105add29",
-    "skills_tree_sha256": "2e15c75cf815a70926b5f66e152bb91ed5e6b34907bf8eb7ba7410ec9be7cc18"
+    "commit": "f6f0c6efa4ac465f6336abfe170ef3074696acc9",
+    "skills_tree_sha256": "c537f987632bdd7aa4c657ff43c5d384f9a4f13b6cb6d63bf6744e8442052448"
   },
   "bundle": {
-    "filename": "LidFly_Codex_Plugin_1.1.41_8082222f5fb6.tar.gz",
-    "url": "https://lidfly.ru/codex-plugin-content/LidFly_Codex_Plugin_1.1.41_8082222f5fb6.tar.gz",
-    "size": 898074,
-    "sha256": "8082222f5fb6b6e5143ce622b03cf5f0a6f432d1b1b0a5652830c8dde668145a",
-    "signature_filename": "LidFly_Codex_Plugin_1.1.41_8082222f5fb6.tar.gz.sig"
+    "filename": "LidFly_Codex_Plugin_1.1.42_a59f41ee90ac.tar.gz",
+    "url": "https://lidfly.ru/codex-plugin-content/LidFly_Codex_Plugin_1.1.42_a59f41ee90ac.tar.gz",
+    "size": 898276,
+    "sha256": "a59f41ee90acdd34a2a1f680e6ab345ddd4a68bfc1224ad432f9ee880688a552",
+    "signature_filename": "LidFly_Codex_Plugin_1.1.42_a59f41ee90ac.tar.gz.sig"
   },
   "key_id": "lidfly-plugin-content-2026-01"
 }
