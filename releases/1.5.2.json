@@ -17,13 +17,28 @@
     "pluginPath": "./plugins/lidfly"
   },
   "publication": {
-    "status": "draft",
+    "status": "published",
     "tag": "installer-v1.5.2",
-    "commit": null,
-    "publishedAt": null
+    "commit": "6d4461a6c5c2e1f4056ce256dfca2769262474b0",
+    "publishedAt": "2026-12-26T17:53:57Z"
   },
   "installers": {
-    "status": "unpublished",
-    "artifacts": []
+    "status": "published",
+    "artifacts": [
+      {
+        "platform": "macos-universal",
+        "filename": "LidFly.Plugin.Lapki_1.5.2_universal.dmg",
+        "url": "https://github.com/awaik/lidfly-plugins/releases/download/installer-v1.5.2/LidFly.Plugin.Lapki_1.5.2_universal.dmg",
+        "size": 9551654,
+        "sha256": "d11aae736ac93d11e5c555825d4146366384ce05014dae193456b216155837e4"
+      },
+      {
+        "platform": "windows-x86_64",
+        "filename": "LidFly.Plugin.Lapki_1.5.2_x64-setup.exe",
+        "url": "https://github.com/awaik/lidfly-plugins/releases/download/installer-v1.5.2/LidFly.Plugin.Lapki_1.5.2_x64-setup.exe",
+        "size": 3061694,
+        "sha256": "33ad77e715453a06d6f274d13b4fff07f9730467f3107bccc5a94fb24690524e"
+      }
+    ]
   }
 }
