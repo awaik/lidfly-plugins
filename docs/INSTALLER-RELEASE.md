@@ -293,7 +293,7 @@ modified/unknown files и Windows path с пробелами/non-ASCII поль�
 
 Для контура Claude Desktop дополнительно проверяются: создание папки LidFly,
 открытие через `claude://cowork/new` на установленном Claude Desktop,
-подключение custom connector `https://lidfly.ru/mcp/v3` с OAuth, «Use existing
+подключение custom connector `https://tech48.lidfly.ru/mcp/v3` с OAuth, «Use existing
 folder» в Cowork, Repair изменённого служебного файла с backup, Remove с
 сохранением пользовательских документов и поведение при отсутствующем
 Claude Desktop (понятная ошибка handler, папка не откатывается).

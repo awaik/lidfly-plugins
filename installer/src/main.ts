@@ -174,7 +174,7 @@ app.innerHTML = `
             <h3>Подключите MCP в Claude Desktop</h3>
             <p>Откройте Settings → Connectors → «Add custom connector», вставьте адрес и войдите в LidFly по email.</p>
             <div class="mcp-row">
-              <code id="claude-mcp-url">https://lidfly.ru/mcp/v3</code>
+              <code id="claude-mcp-url">https://tech48.lidfly.ru/mcp/v3</code>
               <button id="copy-mcp" class="button button-m button-primary">Скопировать адрес</button>
             </div>
           </div>

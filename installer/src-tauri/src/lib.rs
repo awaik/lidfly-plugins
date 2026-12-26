@@ -20,7 +20,9 @@ use models::{
 use operations::{FailPoint, InstallLayout, InstallerCore};
 
 const CLAUDE_FOLDER_NAME: &str = "LidFly";
-const LIDFLY_MCP_URL: &str = "https://lidfly.ru/mcp/v3";
+/// Коннектор Claude Desktop ходит в LidFly из облака Anthropic, для него отдельный адрес.
+/// Плагин Codex подключается с компьютера клиента и остаётся на https://lidfly.ru/mcp/v3.
+const CLAUDE_CONNECTOR_URL: &str = "https://tech48.lidfly.ru/mcp/v3";
 const CLAUDE_DEFAULT_PROMPT: &str =
     "Прочитай файл CLAUDE.md в этой папке и помоги мне начать работу с LidFly.";
 use tauri::path::BaseDirectory;
@@ -302,7 +304,7 @@ fn get_claude_status(app: AppHandle) -> Result<ClaudeProjectStatusPayload, Clien
     Ok(ClaudeProjectStatusPayload {
         folder_path: core.root_path().to_string_lossy().into_owned(),
         project_commit,
-        mcp_url: LIDFLY_MCP_URL.to_owned(),
+        mcp_url: CLAUDE_CONNECTOR_URL.to_owned(),
         status,
     })
 }

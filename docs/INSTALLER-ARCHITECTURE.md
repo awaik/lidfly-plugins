@@ -4,7 +4,7 @@
 
 `LidFly Plugin Lapki` — отдельное Tauri 2 приложение. Оно сохраняет проверенную локальную копию marketplace в per-user `app_data_dir`, затем открывает карточку плагина через документированный `codex://` URI. Пользователь сам нажимает кнопку установки в Codex и проходит OAuth LidFly по email.
 
-Вторая, необязательная цель — Claude Desktop (Cowork). Установщик создаёт пользовательскую папку `<home>/LidFly` со снапшотом клиентского шаблона `awaik/direct-mcp-ai-project` (CLAUDE.md, скиллы, инструкции), обновляет в ней только свои managed-файлы и открывает папку через документированный deep link `claude://cowork/new`. MCP-коннектор `https://lidfly.ru/mcp/v3` пользователь добавляет вручную в настройках Claude, там же проходит OAuth; проект Cowork он подключает сам через «Use existing folder».
+Вторая, необязательная цель — Claude Desktop (Cowork). Установщик создаёт пользовательскую папку `<home>/LidFly` со снапшотом клиентского шаблона `awaik/direct-mcp-ai-project` (CLAUDE.md, скиллы, инструкции), обновляет в ней только свои managed-файлы и открывает папку через документированный deep link `claude://cowork/new`. MCP-коннектор `https://tech48.lidfly.ru/mcp/v3` (`CLAUDE_CONNECTOR_URL`: коннектор ходит из облака Anthropic) пользователь добавляет вручную в настройках Claude, там же проходит OAuth; проект Cowork он подключает сам через «Use existing folder».
 
 Приложение не устанавливает и не обновляет Codex или Claude Desktop, не вызывает их CLI и не редактирует `~/.codex/config.toml`, `claude_desktop_config.json`, plugin cache или OAuth-сессии этих приложений.
 
@@ -37,7 +37,7 @@ codex://plugins/?marketplacePath=<percent-encoded-absolute-path>
 claude://cowork/new?folder=<encoded-path>&q=<encoded-prompt>
 ```
 
-Remote MCP остаётся только `https://lidfly.ru/mcp/v3` с transport `http`. В marketplace-части bundle нет исполняемого кода; снапшот `claude-project/` переносит инструкции, скиллы и вспомогательные скрипты публичного шаблон-репозитория, но исключает автоматически исполняемые hooks и project MCP settings. Установщик оставшиеся скрипты не запускает и раскладывает как обычные данные. API-ключей и OAuth-токенов в bundle нет.
+Remote MCP плагина остаётся только `https://lidfly.ru/mcp/v3` с transport `http`. В marketplace-части bundle нет исполняемого кода; снапшот `claude-project/` переносит инструкции, скиллы и вспомогательные скрипты публичного шаблон-репозитория, но исключает автоматически исполняемые hooks и project MCP settings. Установщик оставшиеся скрипты не запускает и раскладывает как обычные данные. API-ключей и OAuth-токенов в bundle нет.
 
 ## Детерминированный plugin bundle
 
