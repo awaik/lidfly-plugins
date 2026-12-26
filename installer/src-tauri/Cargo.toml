@@ -1,6 +1,6 @@
 [package]
 name = "lidfly-codex-plugin-installer"
-version = "1.5.1"
+version = "1.5.2"
 description = "LidFly marketplace installer for Codex"
 authors = ["LidFly"]
 license = "MIT"
