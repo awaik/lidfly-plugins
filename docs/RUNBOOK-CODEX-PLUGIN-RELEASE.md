@@ -136,7 +136,7 @@ npm run release:content:verify -- \
 git tag plugin-vX.Y.Z
 git push origin plugin-vX.Y.Z
 gh release create plugin-vX.Y.Z \
-  --repo awaik/lidfly-plugins \
+  --repo Lidfly-LLC/lidfly-plugins \
   --verify-tag \
   --title "LidFly plugin content X.Y.Z" \
   /absolute/output/plugin-X.Y.Z/LidFly_Codex_Plugin_X.Y.Z_*.tar.gz \

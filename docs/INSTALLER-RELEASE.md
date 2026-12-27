@@ -261,7 +261,7 @@ hash, несовпадающий plugin bundle, platform evidence от друг�
 ```sh
 FINAL_DIR='/absolute/output/X.Y.Z/final'
 gh release create installer-vX.Y.Z \
-  --repo awaik/lidfly-plugins \
+  --repo Lidfly-LLC/lidfly-plugins \
   --verify-tag \
   --title 'LidFly Plugin Lapki X.Y.Z' \
   --notes 'Release notes' \

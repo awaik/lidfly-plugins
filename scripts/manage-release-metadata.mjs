@@ -16,7 +16,9 @@ const latestPath = path.join(releasesDir, "latest.json");
 const SEMVER = /^\d+\.\d+\.\d+$/;
 const SHA256 = /^[a-f0-9]{64}$/;
 const COMMIT = /^[a-f0-9]{40}$/;
-const REPOSITORY = "https://github.com/awaik/lidfly-plugins";
+const REPOSITORY = "https://github.com/Lidfly-LLC/lidfly-plugins";
+// Releases published before the transfer to Lidfly-LLC keep their original URLs.
+const LEGACY_REPOSITORY = "https://github.com/awaik/lidfly-plugins";
 const LEGACY_APP_NAME = "LidFly Codex Plugin Installer";
 const LAST_LEGACY_APP_NAME_VERSION = "1.3.0";
 
@@ -97,7 +99,7 @@ function validatePublication(metadata, expectedTag) {
   }
 }
 
-function validateArtifact(artifact, tag) {
+function validateArtifact(artifact, tag, repository) {
   exactKeys(
     artifact,
     ["filename", "platform", "sha256", "size", "url"],
@@ -129,7 +131,7 @@ function validateArtifact(artifact, tag) {
     url.protocol === "https:" && url.hostname === "github.com",
     "artifact URL must use GitHub HTTPS",
   );
-  const expectedPrefix = `/awaik/lidfly-plugins/releases/download/${tag}/`;
+  const expectedPrefix = `${new URL(repository).pathname}/releases/download/${tag}/`;
   assert(
     url.pathname.startsWith(expectedPrefix),
     `artifact URL must point to ${tag}`,
@@ -164,7 +166,11 @@ function validateInstallers(metadata) {
   );
   const platforms = new Set();
   for (const artifact of metadata.installers.artifacts) {
-    validateArtifact(artifact, metadata.publication.tag);
+    validateArtifact(
+      artifact,
+      metadata.publication.tag,
+      metadata.marketplace.repository,
+    );
     assert(
       !platforms.has(artifact.platform),
       `duplicate platform ${artifact.platform}`,
@@ -187,7 +193,7 @@ function validateMarketplace(marketplace) {
   );
   assert(
     marketplace.name === "lidfly" &&
-      marketplace.repository === REPOSITORY &&
+      [REPOSITORY, LEGACY_REPOSITORY].includes(marketplace.repository) &&
       marketplace.catalogPath === "./.agents/plugins/marketplace.json" &&
       marketplace.pluginPath === "./plugins/lidfly",
     "marketplace contract changed",

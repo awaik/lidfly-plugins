@@ -3,7 +3,7 @@
   "name": "ru.lidfly/mcp",
   "description": "LidFly MCP Server & Plugin (RU/EN): Yandex Direct, Yandex Metrika, Wordstat, Webmaster, Audience, AppMetrica, VK Ads, VKontakte communities (vk_social), Telegram channels, MAX Messenger channels, Avito & Avito Ads, LidFly Sites & Commerce, AI Consultant, Word (.docx) documents, free video/audio transcription, and 32 agent skills.",
   "repository": {
-    "url": "https://github.com/awaik/lidfly-plugins",
+    "url": "https://github.com/Lidfly-LLC/lidfly-plugins",
     "source": "github"
   },
   "version_detail": {

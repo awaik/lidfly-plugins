@@ -112,7 +112,7 @@ codex plugin add lidfly@lidfly
 Это альтернативный способ для тех, кто работает в терминале:
 
 ```sh
-codex plugin marketplace add awaik/lidfly-plugins
+codex plugin marketplace add Lidfly-LLC/lidfly-plugins
 codex plugin add lidfly@lidfly
 ```
 
@@ -216,7 +216,7 @@ codex plugin marketplace remove lidfly
 
 ## English Overview: LidFly Plugin & Desktop Installer for OpenAI Codex and Claude Desktop (MCP v3)
 
-**LidFly Plugin Lapki** and the `awaik/lidfly-plugins` marketplace repository provide a one-click desktop installer (macOS universal DMG & Windows x64) and official plugin bundle for **OpenAI Codex** and **Claude Desktop (Cowork)**, connecting them to **LidFly MCP (`https://lidfly.ru/mcp/v3`)** with **32 specialized skills**:
+**LidFly Plugin Lapki** and the `Lidfly-LLC/lidfly-plugins` marketplace repository provide a one-click desktop installer (macOS universal DMG & Windows x64) and official plugin bundle for **OpenAI Codex** and **Claude Desktop (Cowork)**, connecting them to **LidFly MCP (`https://lidfly.ru/mcp/v3`)** with **32 specialized skills**:
 
 - **Yandex Direct MCP, Yandex Metrika MCP, Wordstat MCP, Webmaster MCP, Yandex Audience MCP & AppMetrica MCP:** full campaign lifecycle, web analytics, search demand research, site indexing diagnostics, and CRM audience segments.
 - **VK Ads MCP & VKontakte MCP (`vk_social`):** ad campaigns, lead forms, retargeting, and VKontakte community wall posts, stories, comments moderation, messages, and statistics.
