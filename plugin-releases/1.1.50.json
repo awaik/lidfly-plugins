@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "status": "draft",
-  "min_installer_version": "1.2.0",
+  "published_at": "2026-12-29T05:50:39.000Z",
+  "min_installer_version": "1.3.0",
   "plugin": {
     "name": "lidfly",
     "version": "1.1.50"
@@ -11,5 +11,13 @@
     "repository": "https://github.com/awaik/direct-mcp-ai-project",
     "commit": "1e0c0e26a53a81f290a6bca9c531c29d7e2ff195",
     "skills_tree_sha256": "d0d88c1c7b6830ffdff3e22092c2c7b983d0a3b45a35c6f14ecf49d65b78eb98"
-  }
+  },
+  "bundle": {
+    "filename": "LidFly_Codex_Plugin_1.1.50_027bd3b90a7c.tar.gz",
+    "url": "https://lidfly.ru/codex-plugin-content/LidFly_Codex_Plugin_1.1.50_027bd3b90a7c.tar.gz",
+    "size": 917236,
+    "sha256": "027bd3b90a7cbeacd64fcded57c6488259cf81bd64913ceba584af56807db087",
+    "signature_filename": "LidFly_Codex_Plugin_1.1.50_027bd3b90a7c.tar.gz.sig"
+  },
+  "key_id": "lidfly-plugin-content-2026-01"
 }
